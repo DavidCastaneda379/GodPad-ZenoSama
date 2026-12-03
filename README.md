@@ -45,11 +45,11 @@ Capturas ejecutadas directamente en dispositivo físico (**Xiaomi Redmi Note 13 
 
 | Tema Claro (Material 3) | Tema Oscuro (Material 3) |
 | :---: | :---: |
-| <img src="evidencias/tema_claro.jpeg" width="220" alt="Pantalla principal en tema claro" /> | <img src="evidencias/tema_oscuro.jpeg" width="220" alt="Pantalla principal en tema oscuro" /> |
+| <img src="evidencias/tema_claro.jpeg?v=2" width="220" alt="Pantalla principal en tema claro" /> | <img src="evidencias/tema_oscuro.jpeg?v=2" width="220" alt="Pantalla principal en tema oscuro" /> |
 
 | Lista Desplegable (Spinner) | Ficha Flotante · Vegeta IV |
 | :---: | :---: |
-| <img src="evidencias/ficha_inicio.jpeg" width="220" alt="Lista desplegable de guerreros en Spinner" /> | <img src="evidencias/ficha_vegeta.jpeg" width="220" alt="Ficha flotante de Vegeta IV" /> |
+| <img src="evidencias/ficha_inicio.jpeg?v=2" width="220" alt="Lista desplegable de guerreros en Spinner" /> | <img src="evidencias/ficha_vegeta.jpeg?v=2" width="220" alt="Ficha flotante de Vegeta IV" /> |
 
 ---
 
