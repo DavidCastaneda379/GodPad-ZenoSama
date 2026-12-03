@@ -39,17 +39,17 @@ Respecto al prototipo base, se implementaron las siguientes mejoras funcionales 
 
 ---
 
-## 🎨 3. Diseño de Interfaz (Bocetos, Wireframes y Mockups)
+## 📱 3. Evidencias de Implementación (Dispositivo Real)
 
-<img width="799" height="1600" alt="WhatsApp Image 2026-12-03 at 9 27 04 AM" src="https://github.com/user-attachments/assets/d5563be7-8b07-40c7-941b-ccf459805a5c" />
-<img width="789" height="1600" alt="WhatsApp Image 2026-12-03 at 9 26 53 AM" src="https://github.com/user-attachments/assets/c5816ca7-785a-4cb0-9353-c61e9e05556c" />
+Capturas ejecutadas directamente en dispositivo físico (**Xiaomi Redmi Note 13 Pro**) verificando el soporte de **Material Design 3** en modo claro y oscuro, el listado del `Spinner` y la ficha flotante:
 
----
+| Tema Claro (Material 3) | Tema Oscuro (Material 3) |
+| :---: | :---: |
+| <img src="evidencias/tema_claro.jpeg" width="220" alt="Pantalla principal en tema claro" /> | <img src="evidencias/tema_oscuro.jpeg" width="220" alt="Pantalla principal en tema oscuro" /> |
 
-## 📱 4. Evidencias de Implementación (Dispositivo Real)
-
-<img width="789" height="1600" alt="WhatsApp Image 2026-12-03 at 9 27 15 AM" src="https://github.com/user-attachments/assets/95d5fdde-51e3-4ef1-bdab-5701a2673474" />
-<img width="788" height="1600" alt="WhatsApp Image 2026-12-03 at 9 27 27 AM" src="https://github.com/user-attachments/assets/bdb2b321-3dc1-4e8a-86e0-5c99e478b699" />
+| Lista Desplegable (Spinner) | Ficha Flotante · Vegeta IV |
+| :---: | :---: |
+| <img src="evidencias/ficha_inicio.jpeg" width="220" alt="Lista desplegable de guerreros en Spinner" /> | <img src="evidencias/ficha_vegeta.jpeg" width="220" alt="Ficha flotante de Vegeta IV" /> |
 
 ---
 
