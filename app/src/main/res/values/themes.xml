@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.GodPadZenoSama" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#5B3E96</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#E7DEFF</item>
+        <item name="colorOnPrimaryContainer">#1B014E</item>
+        <item name="colorTertiary">#7C5800</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FFDEA6</item>
+        <item name="colorOnTertiaryContainer">#271900</item>
+    </style>
+
+    <style name="Theme.GodPadZenoSama" parent="Base.Theme.GodPadZenoSama" />
+</resources>
